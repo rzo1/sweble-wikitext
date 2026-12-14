@@ -58,7 +58,7 @@
 		<!-- Dependencies -->
 		<osr-common.version>3.0.8</osr-common.version>
 		<!-- Should be ${project.version} but that causes trouble with the release plugin -->
-		<jaxb-api.version>4.0.5</jaxb-api.version>
+		<jaxb-api.version>4.0.6</jaxb-api.version>
 		<jaxb-impl.version>4.0.10</jaxb-impl.version>
 
 		<!-- override from osr parent -->
